@@ -6,14 +6,3 @@ This project is an application that simulates an infectious disease, similar to 
 We wanted to create a light GUI environment that did not consumed many resources, so we decided to implement the main logic and interactions behind the scenes through our previously introduced classes that way our GUI would only perform the display changes in the continents. With that in mind we made a dynamic GUI with some adjustable parameters the user could interact to appreciate the difference in the results and at the same time the program would dynamically adjust itself to use only the necessary memory to run the application. We also implemented a configuration saving and loading mechanism to allow users to save and load current or previous simulation configurations.
  
 The Initial screen is a menu so that the user can select his or her configuration options before running the simulation. After clicking the start button, the window would change to the world setup with tall the continents and its specified percentage of the different type of cells. The Status Bar shows provides some information about the days passed in the simulations and the amount of Zombies and Humans left in the world. At the end  of the simulation, a pop up message would to notify the user of who won the simulated battle and how much percentage of the world they took.
-
-For the drawing on the screen we used a buffered device context to avoid flickering and for the representation of each cell type we used the following icons:
-				  		 
-Zombie          Human		Resource 	  Trap
-
-> For representing our continents we used grey squares of different predefined sizes and we implemented a blue background as to represent the ocean, and here is the final representation of our finished application
-
-### Authors
-+ Gavin Chin
-+ Alex Rivero
-+ Javier Vega
