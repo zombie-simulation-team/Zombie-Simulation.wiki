@@ -13,3 +13,7 @@ Zombie          Human		Resource 	  Trap
 
 > For representing our continents we used grey squares of different predefined sizes and we implemented a blue background as to represent the ocean, and here is the final representation of our finished application
 
+### Authors
++ Gavin Chin
++ Alex Rivero
++ Javier Vega
