@@ -1,1 +1,2 @@
 ## Welcome to the Zombie-Simulation wiki!
+This project is an application that simulates an infectious disease, similar to a zombie apocalypse, that spreads throughout the world. The objective is to use tools and skills we learned throughout the semester to create an application that cover several of those topics. The application will be able to run on many of the common operating systems used today such as Windows, Mac OS, and Linux. Also, available to perform and work on ARM or x86 processors.
